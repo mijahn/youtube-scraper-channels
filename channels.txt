@@ -93,6 +93,7 @@ channel: https://www.youtube.com/@alexpdfbusiness
 channel: https://www.youtube.com/@kunchenguid
 channel: https://www.youtube.com/@UpFlip
 channel: https://www.youtube.com/@RoboNuggets
+channel: https://www.youtube.com/@kaiexplainsYT
 
 
 # lists

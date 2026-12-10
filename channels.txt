@@ -94,6 +94,8 @@ channel: https://www.youtube.com/@kunchenguid
 channel: https://www.youtube.com/@UpFlip
 channel: https://www.youtube.com/@RoboNuggets
 channel: https://www.youtube.com/@kaiexplainsYT
+channel: https://www.youtube.com/@danmartell
+channel: https://www.youtube.com/@MartellOnBusiness
 
 
 # lists

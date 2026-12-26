@@ -98,6 +98,8 @@ channel: https://www.youtube.com/@danmartell
 channel: https://www.youtube.com/@MartellOnBusiness
 channel: https://www.youtube.com/@MoreMozi
 channel: https://www.youtube.com/@ACQofficial
+channel: https://www.youtube.com/@AlexHormozi
+channel: https://www.youtube.com/@AlexHormozi/streams
 channel: https://www.youtube.com/@claude
 
 

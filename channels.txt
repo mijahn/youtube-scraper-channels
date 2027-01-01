@@ -102,6 +102,7 @@ channel: https://www.youtube.com/@AlexHormozi
 channel: https://www.youtube.com/@AlexHormozi/streams
 channel: https://www.youtube.com/@claude
 channel: https://www.youtube.com/@PodcastBigDeal
+channel: https://m.youtube.com/@Tahaelharti_ai
 
 
 # lists

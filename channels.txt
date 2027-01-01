@@ -101,6 +101,7 @@ channel: https://www.youtube.com/@ACQofficial
 channel: https://www.youtube.com/@AlexHormozi
 channel: https://www.youtube.com/@AlexHormozi/streams
 channel: https://www.youtube.com/@claude
+channel: https://www.youtube.com/@PodcastBigDeal
 
 
 # lists
